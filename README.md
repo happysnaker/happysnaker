@@ -2,7 +2,7 @@
 
 Backend / systems engineer focused on **Go**, **Java**, distributed systems, RPC infrastructure, performance-oriented engineering, and selective real OSS fixes. Current flagship: **[qq-ai-bot](https://github.com/happysnaker/qq-ai-bot)** — a production-minded self-hosted **QQ ↔ AI** bridge for **OneBot 11 / NapCat / LLOneBot** and **ACP-compatible agents**, with persistent sessions, progress streaming, `/metrics`, and a Docker demo stack.
 
-> Need the same cleanup on your own GitHub? I offer a **¥29.9 quick blunt first-impression read** and a **¥99 full async packaging pass** for pinned repos, README cleanup, and landing-page positioning. **First paid request in July gets upgraded from one page to two public pages at the same price**. Preview the style in the [redacted sample audit](https://github.com/happysnaker/github-profile-checklist/blob/main/docs/redacted-audit-sample.md).
+> Need the same cleanup on your own GitHub? I offer a **¥29.9 quick blunt first-impression read** and a **¥99 full async packaging pass** for pinned repos, README cleanup, and landing-page positioning. **First paid request in July gets upgraded from one page to two public pages at the same price**.
 
 ## Focus
 
@@ -14,12 +14,9 @@ Backend / systems engineer focused on **Go**, **Java**, distributed systems, RPC
 
 - **[qq-ai-bot](https://github.com/happysnaker/qq-ai-bot)** — production-grade self-hosted **QQ ↔ AI** bot scaffold using **OneBot 11**, **ACP-compatible agent bridging**, persistent sessions, progress streaming, runtime metrics, and a public project page at [happysnaker.github.io/qq-ai-bot](https://happysnaker.github.io/qq-ai-bot/)
 - **[happydb](https://github.com/happysnaker/happydb)** — learning-oriented relational database implementation in Java covering storage, indexing, MVCC-style visibility, recovery, query execution, optimization, and replication experiments
-- **[go-service-starter](https://github.com/happysnaker/go-service-starter)** — minimal production-minded Go HTTP service starter with config loading, structured logging, health endpoints, graceful shutdown, and Docker packaging
-- **[go-http-middleware-kit](https://github.com/happysnaker/go-http-middleware-kit)** — reusable `net/http` middleware for request IDs, structured logging, panic recovery, timeouts, and real IP handling
 - **[CSAPPLabsAndNotes](https://github.com/happysnaker/CSAPPLabsAndNotes)** — CS:APP lab notes, systems-learning walkthroughs, and low-level computer-systems study material
 - **[Resume](https://github.com/happysnaker/Resume)** — responsive HTML/CSS/JS resume and portfolio template for GitHub Pages, personal sites, and developer landing pages
 
-Also: **[system-design-checklist](https://github.com/happysnaker/system-design-checklist)**, **[production-readiness-checklist](https://github.com/happysnaker/production-readiness-checklist)**, and **[backend-engineer-checklist](https://github.com/happysnaker/backend-engineer-checklist)** for interview prep, launch reviews, and backend growth direction.
 
 ## Selected recent OSS work
 
@@ -33,7 +30,6 @@ Also: **[system-design-checklist](https://github.com/happysnaker/system-design-c
 - **[urfave/cli#2381](https://github.com/urfave/cli/pull/2381)** — reject legacy v1-style `Name: "flag, f"` alias syntax with an explicit migration error instead of silently dropping the alias
 - **[cli/cli#13766](https://github.com/cli/cli/pull/13766)** — fix `gh skill install --dir ...` so a custom install directory no longer still forces an interactive target-agent selection step
 - **[urfave/cli-altsrc#50](https://github.com/urfave/cli-altsrc/pull/50)** — make config-backed map/object values round-trip correctly into `StringMapFlag` via the same serialized format used by `urfave/cli/v3`
-- Built and shipped **[go-http-middleware-kit](https://github.com/happysnaker/go-http-middleware-kit)** — a small Go middleware library for request IDs, logging, panic recovery, real IP extraction, and timeouts
 - Packaged and published **[happydb](https://github.com/happysnaker/happydb)** as a public systems-learning project around database internals, storage, recovery, and distributed-systems experiments
 
 **Quality / observability / SDK**
@@ -71,8 +67,7 @@ If my open-source work, reusable templates, code contributions, or engineering a
 - **Fastest low-friction tip:** if one repo, checklist, or contribution saved you 10 minutes, `¥9.9` / `¥19.9` is already meaningful
 - **Best paid option:** `¥99` async review for GitHub profile packaging, pinned repo cleanup, README polish, or one focused landing page via the review page: [happysnaker.github.io/review](https://happysnaker.github.io/review/)
 - **Current low-friction offer:** first paid request in July gets **one extra public page / README** in the same pass at no extra charge
-- **Preview first:** redacted sample audit in **[github-profile-checklist](https://github.com/happysnaker/github-profile-checklist/blob/main/docs/redacted-audit-sample.md)**
-- If **qq-ai-bot**, **Resume (161★)**, **CSAPPLabsAndNotes (70★)**, **github-profile-checklist**, or one recent OSS fix helped, direct support is especially appreciated.
+- If **qq-ai-bot**, **Resume (161★)**, **CSAPPLabsAndNotes (70★)**, or one recent OSS fix helped, direct support is especially appreciated.
 - If a repo helped your interview prep, design review, or implementation work, direct support is especially appreciated.
 - Details for lightweight async feedback are also listed on the support page.
 
