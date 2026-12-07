@@ -23,8 +23,6 @@
 | Repo | Proof signal | Current posture | Next maintenance move |
 |---|---|---|---|
 | [`happydb`](https://github.com/happysnaker/happydb) | Java database internals: storage engine, B+ tree, MVCC, recovery, optimizer, Raft experiments | Good systems signal, pinned/highlighted | Consider proof index entry with architecture / tests / design notes |
-| [`go-service-starter`](https://github.com/happysnaker/go-service-starter) | Production-minded Go service skeleton: config, logging, health, graceful shutdown, Docker | Good backend craft signal | Keep as pinned support proof; avoid overpromoting until it has more users/examples |
-| [`go-http-middleware-kit`](https://github.com/happysnaker/go-http-middleware-kit) | Reusable net/http middleware: request IDs, logging, recovery, timeout, real IP | Good Go library signal | Keep docs/examples sharp; avoid running Go build/test locally per workspace rule |
 | [`CSAPPLabsAndNotes`](https://github.com/happysnaker/CSAPPLabsAndNotes) | Systems fundamentals and CSAPP study proof | Strong stars/forks relative to account; now routes to the frozen sponsor one-pager | Keep as proof of fundamentals; sponsor route should stay light-touch |
 | [`HRpc`](https://happysnaker.github.io/hrpc/) | Java / Netty RPC learning project | Public project page exists; source repo is private, so do not link the private GitHub repo from public profile surfaces | Later: decide whether to publish source, keep as page-only proof, or de-emphasize |
 
@@ -33,11 +31,7 @@
 | Repo | Role | Current posture | Next maintenance move |
 |---|---|---|---|
 | [`Resume`](https://github.com/happysnaker/Resume) | Portfolio template with existing stars/forks | Strong social proof, less aligned with current backend/agent direction; now routes to the frozen sponsor one-pager | Keep pinned only if social proof matters; otherwise consider replacing with RDLeader manually |
-| [`github-profile-checklist`](https://github.com/happysnaker/github-profile-checklist) | Supports paid review / profile packaging offer | Useful funnel asset; now routes to the frozen sponsor one-pager and has sponsorware / maintenance topics | Keep sample audit linked from profile support section; keep support-surface coverage evidence fresh |
 | [`review / deploy-read funnel`](https://happysnaker.github.io/review/) | Paid review / deploy-read conversion surface | Review page, deploy-read sample, support page, 10-second support router, mailto templates, and CI-backed `check_review_funnel.py` now keep `¥29.9` / `¥99` paths visible | Keep `Deploy read` and `support/#sponsor-router` visible from profile, sponsor packet, support files, and share kit; verify with `python3 scripts/check_review_funnel.py --site-root ../happysnaker.github.io --live --timeout 8 --json` |
-| [`backend-engineer-checklist`](https://github.com/happysnaker/backend-engineer-checklist) | Backend interview / self-review checklist | Support content for profile; routes to frozen sponsor one-pager; has sponsorware / maintenance topics | Keep as supportive asset, not flagship; keep examples and coverage row fresh |
-| [`system-design-checklist`](https://github.com/happysnaker/system-design-checklist) | Architecture / interview / design review checklist | Support content for profile; routes to frozen sponsor one-pager; has sponsorware / maintenance topics | Keep as supportive asset, not flagship; keep examples and coverage row fresh |
-| [`production-readiness-checklist`](https://github.com/happysnaker/production-readiness-checklist) | Release / launch / on-call checklist | Aligns with reliability/backend positioning; routes to frozen sponsor one-pager; has sponsorware / maintenance topics | Consider linking from proof index if it gets examples; keep coverage row fresh |
 | [`.github`](https://github.com/happysnaker/.github) | Default community health files | Enables default support/contribution/code-of-conduct and funding fallback; routes repos without local support files through `support/#sponsor-router` | Keep quiet; maintain default hygiene and support-router fallback only |
 | [`happysnaker.github.io`](https://github.com/happysnaker/happysnaker.github.io) | Blog / landing pages | Public site backing profile links | Keep accurate with support/review/project pages |
 
@@ -73,11 +67,9 @@ Current pinned repos still include `Resume`. If the goal is strongest technical 
 1. `qq-ai-bot`
 2. `RDLeader`
 3. `happydb`
-4. `go-service-starter`
-5. `go-http-middleware-kit`
-6. `CSAPPLabsAndNotes`
+4. `CSAPPLabsAndNotes`
 
-Rationale: this keeps one flagship bot-infra repo, one agent-ops control-plane repo, one Java systems project, two Go/backend craft repos, and one CS fundamentals repo.
+Rationale: this keeps one flagship bot-infra repo, one agent-ops control-plane repo, one Java systems project, and one CS fundamentals repo.
 
 ## Operating cadence
 See also: [GitHub operations cadence](operations-cadence.md).

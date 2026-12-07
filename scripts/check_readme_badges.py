@@ -42,8 +42,6 @@ FIRST_SCREEN_REQUIRED_TEXT = (
     "Technical projects",
     "Open-source contributions",
     "happydb",
-    "go-service-starter",
-    "go-http-middleware-kit",
     "CSAPPLabsAndNotes",
 )
 

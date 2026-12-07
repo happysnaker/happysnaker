@@ -13,17 +13,13 @@ Recommended pinned set:
 1. `qq-ai-bot`
 2. `RDLeader`
 3. `happydb`
-4. `go-service-starter`
-5. `go-http-middleware-kit`
-6. `CSAPPLabsAndNotes`
+4. `CSAPPLabsAndNotes`
 
 Why:
 
 - `qq-ai-bot` = bot infrastructure flagship
 - `RDLeader` = agent-ops / control-plane flagship
 - `happydb` = Java/database internals proof
-- `go-service-starter` = Go backend service craft
-- `go-http-middleware-kit` = reusable Go library craft
 - `CSAPPLabsAndNotes` = systems fundamentals proof
 
 Automation already completed around this item:

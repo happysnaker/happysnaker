@@ -23,10 +23,8 @@ Every support or outreach surface should satisfy five properties before asking f
 | External follow-up queue | tracked external PRs plus flagship tracker issues | `python3 scripts/check_external_followups.py --summary`; `python3 scripts/check_external_followups.py --action-class optional-update --json` | rows emit `qualification`, `scorecardAction`, and `postedFollowupUrl`; optional-update rows are Warm, quiet rows are Nurture or No-send, and the `Posted follow-ups` summary prevents duplicate external bumps |
 | Profile/default support fallback | profile support docs, profile issue contact links, default `.github` support/contact files | `python3 scripts/check_support_routes.py --json` | account-wide fallback includes scorecard before generic support asks |
 | Flagship repos | `qq-ai-bot` and `RDLeader` README / SUPPORT / issue-contact files | `python3 scripts/check_support_routes.py --json` | flagship visitors classify before support, external follow-up, or reuse-adjacent asks |
-| Paid-review repos | `Resume` and `github-profile-checklist` | `python3 scripts/check_support_routes.py --json` | profile / README buyers classify before paid review or support asks |
-| Technical-review repos | `backend-engineer-checklist`, `system-design-checklist`, `production-readiness-checklist` | `python3 scripts/check_support_routes.py --json` | backend / system-design / launch-readiness buyers classify before paid review or support asks |
+| Paid-review repos | `Resume` | `python3 scripts/check_support_routes.py --json` | profile / README buyers classify before paid review or support asks |
 | Systems / indie content repos | `CSAPPLabsAndNotes`, `happydb`, `chinese-independent-developer` | `python3 scripts/check_support_routes.py --json` | study, database-internals, and indie-list readers classify before support or paid-review asks |
-| Go docs/template repos | `go-service-starter` and `go-http-middleware-kit` | `python3 scripts/check_support_routes.py --json` | Go service and middleware readers classify before support, deploy-read, or paid-review asks |
 
 ## No-send guardrails
 

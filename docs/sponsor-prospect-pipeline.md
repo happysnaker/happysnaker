@@ -23,7 +23,7 @@ Every outreach / reply should answer four questions:
 | GitHub profile / README customers | Profile README, technical proof index, deploy-read sample, redacted examples | Buy `¥29.9 Quick read` or `¥99 Async review` | `Quick read` / `Async review` | Keep payment evidence private by email only, never in public issues |
 | Sponsor / funder | Current asks, proof-before-payment section, issue-backed sponsorware board | Fund a public issue with a specific note | `qq-ai-bot #26 arm64` or `RDLeader #27` | Tie receipts to public trackers, not vague private promises |
 | RDLeader evaluators | RDLeader project page, distribution kit, submission tracker, license-decision packet | Review public proof or fund submission follow-up | `RDLeader #27` | Do not imply reuse rights until `RDLeader#3` and root license posture are resolved |
-| Backend / systems-study readers | Go starter, middleware kit, backend/system/production checklists, support router | Tip if saved time; buy a packaging pass if their repo needs sharper positioning | repo name or `Quick read` | Do not turn educational repo threads into generic fundraising spam |
+| Backend / systems-study readers | `happydb`, `CSAPPLabsAndNotes`, support router | Tip if saved time; buy a packaging pass if their repo needs sharper positioning | repo name or `Quick read` | Do not turn educational repo threads into generic fundraising spam |
 
 
 ## Coverage ladder
@@ -37,7 +37,7 @@ The prospect pipeline is useful only if readers can reach it from the places the
 | Sponsor release packet | `v2026.07-sponsor-one-pager` release body | `python3 scripts/check_sponsor_release.py --json` |
 | Default account support | default `.github` support files, contribution guide, README, and issue contact links | `python3 scripts/check_support_routes.py --json` |
 | Flagship repos | `qq-ai-bot` and `RDLeader` README / support / issue contact surfaces | `python3 scripts/check_support_routes.py --json` |
-| Paid-review repos | `github-profile-checklist`, `Resume`, backend/system/production checklists, Go starter / middleware, happydb, CSAPP notes, indie list | `python3 scripts/check_support_routes.py --json` |
+| Paid-review repos | `Resume`, happydb, CSAPP notes, indie list | `python3 scripts/check_support_routes.py --json` |
 
 Treat `check_support_routes.py --json` as the coverage source of truth for remote README / support / contact files. Treat `check_site_hygiene.py --live --json` as the source of truth for the rendered public Pages funnel.
 

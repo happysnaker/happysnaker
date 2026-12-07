@@ -6,17 +6,9 @@
 
 | Area | Evidence | Why it matters |
 |---|---|---|
-| Backend service foundations | [`go-service-starter`](https://github.com/happysnaker/go-service-starter) | Minimal Go HTTP service structure with config loading, structured logging, health checks, graceful shutdown, Docker, and reusable docs |
-| HTTP middleware | [`go-http-middleware-kit`](https://github.com/happysnaker/go-http-middleware-kit) | Reusable `net/http` middleware for request IDs, structured logging, panic recovery, timeouts, and real IP handling |
 | Storage and systems depth | [`happydb`](https://github.com/happysnaker/happydb) | Java database internals covering storage, indexing, MVCC-style visibility, recovery, query execution, optimization, and replication experiments |
 | Systems learning | [`CSAPPLabsAndNotes`](https://github.com/happysnaker/CSAPPLabsAndNotes) | CS:APP lab notes and low-level systems-learning material |
 | Profile quality gates | [Profile CI](https://github.com/happysnaker/happysnaker/actions/workflows/ci.yml) and [Profile CodeQL](https://github.com/happysnaker/happysnaker/actions/workflows/codeql.yml) | Keeps the profile README, public docs, stable workflow links, and badges checked |
-
-## Backend service foundations
-
-- `go-service-starter` demonstrates a production-minded Go service baseline: configuration, structured logging, health endpoints, graceful shutdown, Docker packaging, and README-first operation.
-- `go-http-middleware-kit` keeps reusable middleware small and reviewable: request IDs, structured access logs, panic recovery, timeouts, and real IP handling are split into inspectable units.
-- These repositories are intended as practical engineering assets rather than demos: they should be easy to clone, read, run, and adapt.
 
 ## Storage and systems depth
 

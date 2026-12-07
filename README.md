@@ -17,8 +17,6 @@ I keep this profile centered on code that can be read, run, and reviewed: reusab
 ## Technical projects
 
 - **[happydb](https://github.com/happysnaker/happydb)** — Java database internals project covering storage, indexing, MVCC-style visibility, recovery, query execution, optimization, and replication experiments.
-- **[go-service-starter](https://github.com/happysnaker/go-service-starter)** — minimal production-minded Go HTTP service starter with config loading, structured logging, health checks, graceful shutdown, and Docker packaging.
-- **[go-http-middleware-kit](https://github.com/happysnaker/go-http-middleware-kit)** — reusable `net/http` middleware for request IDs, structured logging, panic recovery, timeouts, and real IP handling.
 - **[CSAPPLabsAndNotes](https://github.com/happysnaker/CSAPPLabsAndNotes)** — CS:APP lab notes and systems-learning material.
 
 ## Open-source contributions
@@ -35,7 +33,6 @@ Selected upstream work includes behavior fixes, compatibility cleanup, and docum
 
 ## Reading guide
 
-- For backend engineering style: start with **go-service-starter** and **go-http-middleware-kit**.
 - For storage and systems depth: start with **happydb** and **CSAPPLabsAndNotes**.
 - For upstream contribution history: see the linked contribution ledger and repository activity.
 

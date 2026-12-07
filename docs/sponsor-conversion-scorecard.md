@@ -30,7 +30,7 @@ Scoring rule: **Hot** can receive a direct support/review route, **Warm** can re
 
 | Funnel stage | Current public surface | Conversion question | Concrete next action | Guardrail |
 |---|---|---|---|---|
-| 1. Land | Profile README, project pages, default `.github` support files | Can a new reader understand the strongest projects in under one minute? | Lead with `qq-ai-bot`, `RDLeader`, `happydb`, Go starter / middleware, and the proof index | Do not promote random forks as portfolio centerpieces |
+| 1. Land | Profile README, project pages, default `.github` support files | Can a new reader understand the strongest projects in under one minute? | Lead with `qq-ai-bot`, `RDLeader`, `happydb`, `CSAPPLabsAndNotes`, and the proof index | Do not promote random forks as portfolio centerpieces |
 | 2. Trust | Flagship status snapshot, CI / CodeQL badges, support coverage, technical proof index | Can the reader verify current CI / alert / packaging claims before paying? | Run `python3 scripts/check_github_status.py --summary` and point to proof-before-payment | Do not quote stale green checks as live status |
 | 3. Route | 10-second support router and current concrete asks | Does the reader know whether to Tip / Proof / Review / Fund? | Send <https://happysnaker.github.io/support/#sponsor-router> before payment links | Do not collect payment screenshots, tokens, QR codes, raw logs, or internal URLs in public |
 | 4. Act | Sponsorware board, deploy-read sample, issue-backed support notes | Is there one exact note attached to the payment or help request? | Use `qq-ai-bot #26 arm64`, `RDLeader #27`, `Deploy read`, `Quick read`, or `Async review` | Do not create vague sponsor promises without a public tracker |
@@ -47,7 +47,7 @@ Scoring rule: **Hot** can receive a direct support/review route, **Warm** can re
 | Sponsor / funder | Current asks + sponsorware board + status snapshot | Fund a public outcome with one note | `qq-ai-bot #26 arm64` or `RDLeader #27` | Sponsorship buys private priority or untracked deliverables |
 | GitHub profile / README customer | Deploy-read sample + profile proof hub | `¥29.9 Quick read` or `¥99 Async review` | `Quick read` / `Async review` | Payment screenshots belong in public issues |
 | RDLeader evaluator | RDLeader project page + distribution kit + submission tracker | Review public proof or fund submission follow-up | `RDLeader #27` | RDLeader reuse rights are granted while `RDLeader#3` is open |
-| Backend / systems-study reader | happydb, Go starter / middleware, CSAPP notes, checklist repos | Tip if useful; buy a packaging pass for their repo | repo name or `Quick read` | Educational repo threads should become generic fundraising spam |
+| Backend / systems-study reader | happydb and CSAPP notes | Tip if useful; buy a packaging pass for their repo | repo name or `Quick read` | Educational repo threads should become generic fundraising spam |
 
 ## Weekly review questions
 

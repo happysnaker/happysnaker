@@ -15,8 +15,6 @@ CURRENT_RECOMMENDED = [
     "happysnaker/qq-ai-bot",
     "happysnaker/RDLeader",
     "happysnaker/happydb",
-    "happysnaker/go-service-starter",
-    "happysnaker/go-http-middleware-kit",
     "happysnaker/CSAPPLabsAndNotes",
 ]
 KNOWN_MANUAL_REPLACEMENT = {

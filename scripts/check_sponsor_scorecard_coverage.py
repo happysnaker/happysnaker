@@ -25,9 +25,7 @@ REQUIRED_TEXT = (
     "Profile/default support fallback",
     "Flagship repos",
     "Paid-review repos",
-    "Technical-review repos",
     "Systems / indie content repos",
-    "Go docs/template repos",
     "profile README support/proof block",
     "support page productized offer cards, `qq-ai-bot`, `RDLeader`, review page, deploy-read sample",
     "fund a real host report, fund curator follow-up, buy a deploy read, or tip with attribution",
@@ -36,11 +34,8 @@ REQUIRED_TEXT = (
     "postedFollowupUrl",
     "Posted follow-ups",
     "prevents duplicate external bumps",
-    "`Resume` and `github-profile-checklist`",
-    "`backend-engineer-checklist`, `system-design-checklist`, `production-readiness-checklist`",
+    "`Resume`",
     "`CSAPPLabsAndNotes`, `happydb`, `chinese-independent-developer`",
-    "`go-service-starter` and `go-http-middleware-kit`",
-    "Go service and middleware readers classify before support, deploy-read, or paid-review asks",
     "## No-send guardrails",
     "qq-ai-bot #26 arm64",
     "RDLeader#3",
@@ -63,7 +58,7 @@ BANNED_TEXT = (
     "payment screenshots are fine in public",
 )
 
-MIN_COVERAGE_ROWS = 11
+MIN_COVERAGE_ROWS = 9
 
 
 def count_table_rows(section: str) -> int:

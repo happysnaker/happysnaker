@@ -41,9 +41,7 @@ Expected recommended pins:
 1. `happysnaker/qq-ai-bot`
 2. `happysnaker/RDLeader`
 3. `happysnaker/happydb`
-4. `happysnaker/go-service-starter`
-5. `happysnaker/go-http-middleware-kit`
-6. `happysnaker/CSAPPLabsAndNotes`
+4. `happysnaker/CSAPPLabsAndNotes`
 
 ## 2. RDLeader license posture
 

@@ -46,7 +46,7 @@ Use these cards when someone is close enough to support, sponsor, or buy a revie
 | **Fund a real host report** | Homelab / CasaOS / NAS / SBC users who can validate deployment | <https://github.com/happysnaker/qq-ai-bot/blob/main/docs/public/arm64-casaos-tester-pack.md> | `qq-ai-bot #26 arm64` | one real physical ARM / CasaOS / NAS / SBC report added to the public tracker | Do not say physical ARM / CasaOS validation is complete before the report lands |
 | **Fund curator follow-up** | People who want RDLeader reviewed in agent / coding-agent lists | <https://github.com/happysnaker/RDLeader/blob/main/docs/public/submission-tracker.md> | `RDLeader #27` | one scheduled-review update or maintainer reply follow-up, logged publicly | Keep the RDLeader license caveat visible; this is not a license grant |
 | **Buy a deploy read** | Bot / agent / infra repos that run but still look toy-like | <https://happysnaker.github.io/review/deploy-read-sample/> | `Deploy read` / `Quick read` | one blunt first-impression pass with top 3 fixes and first rewrite target | Only send public links; keep payment evidence private by email |
-| **Tip with attribution** | Readers helped by a repo, checklist, or OSS fix | <https://happysnaker.github.io/support/#sponsor-router> | repo name, for example `happydb` or `go-service-starter` | maintenance credit can be summarized in the operations log when material | Do not turn educational repo threads into generic fundraising spam |
+| **Tip with attribution** | Readers helped by a repo, checklist, or OSS fix | <https://happysnaker.github.io/support/#sponsor-router> | repo name, for example `happydb` | maintenance credit can be summarized in the operations log when material | Do not turn educational repo threads into generic fundraising spam |
 
 ### Offer card — fund a public issue
 
@@ -80,7 +80,7 @@ If one repo, checklist, or OSS fix saved you time, use the support router and in
 
 https://happysnaker.github.io/support/#sponsor-router
 
-Good notes: qq-ai-bot, happydb, go-service-starter, go-http-middleware-kit, CSAPP notes.
+Good notes: qq-ai-bot, happydb, CSAPP notes.
 If you want a funded public outcome instead of a tip, use qq-ai-bot #26 arm64 or RDLeader #27.
 ```
 

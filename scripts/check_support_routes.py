@@ -182,86 +182,6 @@ EXPECTATIONS: tuple[FileExpectation, ...] = (
         ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
     ),
     FileExpectation(
-        "happysnaker/github-profile-checklist",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-github-profile-checklist", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/github-profile-checklist",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Payment%20screenshot", "¥29.9", "¥99", "github-profile-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/github-profile-checklist",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Best payment note", "github-profile-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/github-profile-checklist",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
-        "happysnaker/backend-engineer-checklist",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-backend-engineer-checklist", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/backend-engineer-checklist",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Payment%20screenshot", "¥29.9", "¥99", "backend-engineer-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/backend-engineer-checklist",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Low-friction thanks", "backend-engineer-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/backend-engineer-checklist",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
-        "happysnaker/system-design-checklist",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-system-design-checklist", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/system-design-checklist",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Payment%20screenshot", "¥29.9", "¥99", "system-design-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/system-design-checklist",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Low-friction thanks", "system-design-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/system-design-checklist",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
-        "happysnaker/production-readiness-checklist",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-production-readiness-checklist", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/production-readiness-checklist",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Payment%20screenshot", "¥29.9", "¥99", "production-readiness-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/production-readiness-checklist",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Low-friction thanks", "production-readiness-checklist", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/production-readiness-checklist",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
         "happysnaker/happydb",
         ".github/FUNDING.yml",
         ("https://happysnaker.github.io/support/#from-happydb", SUPPORT_ROUTER),
@@ -280,46 +200,6 @@ EXPECTATIONS: tuple[FileExpectation, ...] = (
         "happysnaker/happydb",
         ".github/ISSUE_TEMPLATE/config.yml",
         ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor prospect pipeline", PROSPECT_PIPELINE, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
-        "happysnaker/go-service-starter",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-go-service-starter", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/go-service-starter",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "¥99", "go-service-starter", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/go-service-starter",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Low-friction thanks", "go-service-starter", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/go-service-starter",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
-    ),
-    FileExpectation(
-        "happysnaker/go-http-middleware-kit",
-        ".github/FUNDING.yml",
-        ("https://happysnaker.github.io/support/#from-go-http-middleware-kit", SUPPORT_ROUTER),
-    ),
-    FileExpectation(
-        "happysnaker/go-http-middleware-kit",
-        "README.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "¥99", "go-http-middleware-kit", "request-id middleware", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots"),
-    ),
-    FileExpectation(
-        "happysnaker/go-http-middleware-kit",
-        ".github/SUPPORT.md",
-        (PROOF_URL, SUPPORT_ROUTER, SPONSOR_RELEASE, INTAKE_REPLIES, PROSPECT_PIPELINE, CONVERSION_SCORECARD, REVIEW_SAMPLE, "Low-friction thanks", "go-http-middleware-kit", "Hot / Warm / Nurture / No-send", "private logs", "payment screenshots", "internal URLs"),
-    ),
-    FileExpectation(
-        "happysnaker/go-http-middleware-kit",
-        ".github/ISSUE_TEMPLATE/config.yml",
-        ("Proof before payment", PROOF_URL, "10-second support router", SUPPORT_ROUTER, "Sponsor / paid-support intake replies", INTAKE_REPLIES, "Sponsor conversion scorecard", CONVERSION_SCORECARD, "Hot / Warm / Nurture / No-send", "privacy guardrails", "Support / direct feedback"),
     ),
     FileExpectation(
         "happysnaker/chinese-independent-developer",
